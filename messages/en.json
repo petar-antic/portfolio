@@ -1,0 +1,45 @@
+{
+  "Metadata": {
+    "title": "Petar Antic | Software Developer & AI Automation",
+    "description": "I design and build modern digital solutions to save you time and streamline your business.",
+    "ogImageAlt": "Petar Antic Portfolio"
+  },
+  "Hero": {
+    "title": "Frontend Developer",
+    "subtitle": "I build modern web experiences",
+    "taglineLine1": "I design and build modern",
+    "taglineLine2": "digital solutions to save you time",
+    "taglineLine3": "and streamline your business.",
+    "backgroundAlt": "Background"
+  },
+  "Navbar": {
+    "brand": "Petar Antic",
+    "services": "Services",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "LanguageSwitcher": {
+    "switchToEn": "English",
+    "switchToSr": "Serbian",
+    "selectLanguage": "Select language"
+  },
+  "CTA": {
+    "discoveryLabel": "Discovery Call",
+    "startProject": "Start your project",
+    "you": "You",
+    "letsTalk": "Let's talk"
+  },
+  "Contact": {
+    "headlineLine1": "Let's build something",
+    "headlineLine2": "great together—start",
+    "headlineLine3": "the conversation",
+    "headlineLine4": "today.",
+    "email": "hello@antic.dev",
+    "emailLabel": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  }
+}

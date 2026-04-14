@@ -1,0 +1,45 @@
+{
+  "Metadata": {
+    "title": "Petar Antic | Softverski developer i AI automatizacija",
+    "description": "Dizajniram i gradim moderne digitalne proizvode koji štede vreme i pojednostavljuju posao.",
+    "ogImageAlt": "Petar Antic portfolio"
+  },
+  "Hero": {
+    "title": "Frontend developer",
+    "subtitle": "Pravim moderne web aplikacije",
+    "taglineLine1": "Dizajniram i gradim moderne",
+    "taglineLine2": "digitalne proizvode koji štede vreme",
+    "taglineLine3": "i pojednostavljuju tvoj posao.",
+    "backgroundAlt": "Pozadina"
+  },
+  "Navbar": {
+    "brand": "Petar Antic",
+    "services": "Usluge",
+    "projects": "Projekti",
+    "experience": "Iskustvo",
+    "contact": "Kontakt",
+    "openMenu": "Otvori meni",
+    "closeMenu": "Zatvori meni"
+  },
+  "LanguageSwitcher": {
+    "switchToEn": "Engleski",
+    "switchToSr": "Srpski",
+    "selectLanguage": "Izaberi jezik"
+  },
+  "CTA": {
+    "discoveryLabel": "Upoznajmo se",
+    "startProject": "Započni projekat",
+    "you": "Ti",
+    "letsTalk": "Pričajmo"
+  },
+  "Contact": {
+    "headlineLine1": "Hajde da zajedno napravimo",
+    "headlineLine2": "nešto sjajno—počni",
+    "headlineLine3": "razgovor",
+    "headlineLine4": "danas.",
+    "email": "hello@antic.dev",
+    "emailLabel": "E-pošta",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  }
+}
