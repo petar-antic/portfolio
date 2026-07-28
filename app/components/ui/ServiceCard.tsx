@@ -26,7 +26,7 @@ const ServiceCard = ({
 
   return (
     <motion.div
-      className="group relative rounded-xl bg-[#161616] border border-white/[0.08] p-6 overflow-hidden cursor-pointer"
+      className="group relative rounded-xl border border-foreground/8 bg-background p-6 overflow-hidden cursor-pointer"
       initial={{ opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
@@ -40,16 +40,16 @@ const ServiceCard = ({
     >
       {/* Header: icon + title */}
       <div className="flex items-center gap-3 mb-4">
-        <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-white/10">
+        <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-foreground/10">
           <motion.div
-            className="absolute inset-0 flex items-center justify-center text-white"
+            className="absolute inset-0 flex items-center justify-center text-foreground"
             animate={{ y: isHovered ? -40 : 0, opacity: isHovered ? 0 : 1 }}
             transition={{ duration: 0.28, ease }}
           >
             <Icon size={20} strokeWidth={1.5} />
           </motion.div>
           <motion.div
-            className="absolute inset-0 flex items-center justify-center text-white"
+            className="absolute inset-0 flex items-center justify-center text-foreground"
             initial={{ y: 40 }}
             animate={{ y: isHovered ? 0 : 40, opacity: isHovered ? 1 : 0 }}
             transition={{ duration: 0.28, ease }}
@@ -62,7 +62,7 @@ const ServiceCard = ({
             {!isHovered ? (
               <motion.h3
                 key="title"
-                className="text-lg font-bold text-white"
+                className="text-lg font-bold text-foreground"
                 initial={{ y: 0 }}
                 exit={{ y: -28, opacity: 0 }}
                 transition={{ duration: 0.28, ease }}
@@ -72,7 +72,7 @@ const ServiceCard = ({
             ) : (
               <motion.h3
                 key="cta"
-                className="text-lg font-bold text-white"
+                className="text-lg font-bold text-foreground"
                 initial={{ y: 28, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 exit={{ y: -28, opacity: 0 }}
@@ -87,7 +87,7 @@ const ServiceCard = ({
 
       {/* Body: description - opacity on hover */}
       <motion.p
-        className="text-[15px] leading-relaxed text-white/70"
+        className="text-[15px] leading-relaxed text-foreground/70"
         animate={{ opacity: isHovered ? 0.4 : 1 }}
         transition={{ duration: 0.25, ease }}
       >
@@ -99,7 +99,7 @@ const ServiceCard = ({
         {tags.map((tag) => (
           <span
             key={tag}
-            className="rounded-md bg-white/[0.08] px-3 py-1.5 text-xs text-white/70"
+            className="rounded-md bg-foreground/8 px-3 py-1.5 text-xs text-foreground/70"
           >
             {tag}
           </span>

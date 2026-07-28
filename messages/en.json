@@ -30,7 +30,8 @@
     "discoveryLabel": "Discovery Call",
     "startProject": "Start your project",
     "you": "You",
-    "letsTalk": "Let's talk"
+    "letsTalk": "Let's talk",
+    "closeModal": "Close"
   },
   "Contact": {
     "headlineLine1": "Let's build something",
@@ -41,5 +42,11 @@
     "emailLabel": "Email",
     "linkedin": "LinkedIn",
     "github": "GitHub"
+  },
+  "PreFooter": {
+    "headline": "Available for work",
+    "contactNow": "Contact Now",
+    "portraitAlt": "Portrait",
+    "backgroundAlt": "Background"
   }
 }

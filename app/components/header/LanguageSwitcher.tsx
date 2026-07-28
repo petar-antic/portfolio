@@ -42,16 +42,16 @@ export default function LanguageSwitcher() {
         aria-controls={menuId}
         aria-label={t("selectLanguage")}
         onClick={() => setOpen((v) => !v)}
-        className="group flex cursor-pointer items-center gap-1 text-[16px] font-medium uppercase tracking-wide transition-colors duration-500 hover:text-white/70"
+        className="group/lang flex cursor-pointer items-center gap-1 text-[16px] font-medium uppercase tracking-wide transition-colors duration-500 hover:text-foreground/70"
       >
-        <span className="relative inline-block tabular-nums text-white after:absolute after:bottom-0 after:left-0 after:block after:h-px after:w-0 after:bg-white after:content-[''] after:transition-[width] after:duration-[500ms] group-hover:after:w-full">
+        <span className="relative inline-block tabular-nums text-foreground after:absolute after:bottom-0 after:left-0 after:block after:h-px after:w-0 after:bg-foreground after:content-[''] after:transition-[width] after:duration-500 group-hover/lang:after:w-full">
           {locale.toUpperCase()}
         </span>
         <ChevronDown
           size={16}
           strokeWidth={1.75}
           aria-hidden
-          className={`shrink-0 transition-transform duration-200 text-white/50 ${open ? "rotate-180" : ""}`}
+          className={`shrink-0 transition-transform duration-200 text-foreground-muted ${open ? "rotate-180" : ""}`}
         />
       </button>
 
@@ -74,7 +74,7 @@ export default function LanguageSwitcher() {
                 setOpen(false);
               }}
               className={`cursor-pointer text-left text-[16px] font-medium uppercase tracking-wide transition-colors duration-500 ${
-                locale === loc ? "text-white" : "text-white/50 hover:text-white"
+                locale === loc ? "text-foreground" : "text-foreground-muted hover:text-foreground"
               }`}
             >
               {loc.toUpperCase()}

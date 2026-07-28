@@ -1,17 +1,17 @@
 import type { ReactNode } from "react";
-import { Urbanist } from "next/font/google";
+import { Inter } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 
-const urbanist = Urbanist({
-  variable: "--font-urbanist",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${urbanist.variable} antialiased`}>
+      <body className={`${inter.variable} antialiased`}>
         {children}
         <Analytics />
       </body>

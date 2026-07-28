@@ -2,6 +2,8 @@
 
 import { useTranslations } from "next-intl";
 import { ArrowUpRight, Mail } from "lucide-react";
+import { InlineWidget } from "react-calendly";
+import { CALENDLY_URL, CALENDLY_PAGE_SETTINGS } from "@/data/calendly";
 
 const SOCIAL_LINKS = [
   { key: "linkedin" as const, href: "https://linkedin.com" },
@@ -20,7 +22,7 @@ const Contact = () => {
       <div className="w-full max-w-[1440px]">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
-            <h2 className="text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
+            <h2 className="text-3xl font-bold leading-tight text-foreground sm:text-4xl lg:text-5xl">
               {t("headlineLine1")}
               <br />
               {t("headlineLine2")}
@@ -33,15 +35,15 @@ const Contact = () => {
           <div className="flex flex-col justify-center">
             <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <p className="text-sm text-white/50">{t("emailLabel")}</p>
+                <p className="text-sm text-foreground-muted">{t("emailLabel")}</p>
                 <a
                   href={`mailto:${email}`}
-                  className="mt-1 inline-flex items-center gap-2 text-lg font-semibold text-white transition-colors hover:text-white/80"
+                  className="mt-1 inline-flex items-center gap-2 text-lg font-semibold text-foreground transition-colors hover:text-foreground/80"
                 >
                   <Mail
                     size={20}
                     strokeWidth={1.75}
-                    className="shrink-0 text-[#f97316]"
+                    className="shrink-0 text-accent"
                     aria-hidden
                   />
                   {email}
@@ -54,7 +56,7 @@ const Contact = () => {
                       href={href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-[15px] font-medium text-white/80 transition-colors hover:text-white"
+                      className="inline-flex items-center gap-1.5 text-[15px] font-medium text-foreground/80 transition-colors hover:text-foreground"
                     >
                       {t(key)}
                       <ArrowUpRight
@@ -70,6 +72,12 @@ const Contact = () => {
             </div>
           </div>
         </div>
+
+        <InlineWidget
+          url={CALENDLY_URL}
+          pageSettings={CALENDLY_PAGE_SETTINGS}
+          styles={{ minWidth: 320, height: 700, marginTop: 64 }}
+        />
       </div>
     </section>
   );
